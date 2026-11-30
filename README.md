@@ -25,7 +25,7 @@
 单文件，Python 3.8+，标准库，无依赖：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOU/ghweek/main/ghweek.py -o ~/.local/bin/ghweek
+curl -fsSL https://raw.githubusercontent.com/jiang114514s/ghweek/main/ghweek.py -o ~/.local/bin/ghweek
 chmod +x ~/.local/bin/ghweek
 ```
 
